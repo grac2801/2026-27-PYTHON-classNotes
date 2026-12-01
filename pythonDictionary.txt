@@ -8,3 +8,10 @@ steven
 stacy
 adeline
 jeremy
+superhero
+frida
+sergio
+tommy
+lisa
+alex
+sophia
